@@ -26,12 +26,12 @@ def banner(t):
   <rect width="1280" height="{h}" fill="{t['bg']}"/>
   <g opacity="0.6">{dots(t, 1280, h)}</g>
   <text x="1230" y="252" text-anchor="end" font-family="Inter Display, Inter, sans-serif" font-weight="800" font-size="270" fill="none" stroke="{stroke_ghost}" stroke-width="2">22</text>
-  <text x="1230" y="292" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="15" letter-spacing="4" fill="{t['slate']}">YEARS IN PRODUCTION</text>
+  <text x="1230" y="292" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="18" letter-spacing="3" fill="{t['slate']}">YEARS IN PRODUCTION</text>
   <rect x="64" y="86" width="4" height="148" rx="2" fill="{t['accent']}"/>
-  <text x="96" y="112" font-family="DejaVu Sans Mono, monospace" font-size="15" letter-spacing="3.2" fill="{t['accent']}">SITE RELIABILITY · PLATFORM · CLOUD</text>
+  <text x="96" y="112" font-family="DejaVu Sans Mono, monospace" font-size="19" letter-spacing="2.6" fill="{t['accent']}">SITE RELIABILITY · PLATFORM · CLOUD</text>
   <text x="94" y="192" font-family="Inter Display, Inter, sans-serif" font-weight="800" font-size="76" letter-spacing="-1.5" fill="{t['ink']}">Alejandro Cavallo</text>
-  <text x="96" y="234" font-family="Inter, sans-serif" font-weight="400" font-size="23" fill="{t['slate']}">Payments-grade infrastructure, run without drama.</text>
-  <text x="96" y="286" font-family="DejaVu Sans Mono, monospace" font-size="14" letter-spacing="2" fill="{t['slate']}">SANTA FE, AR · UTC-3 · REMOTE FOR US · EU · LATAM</text>
+  <text x="96" y="234" font-family="Inter, sans-serif" font-weight="400" font-size="27" fill="{t['slate']}">Payments-grade infrastructure, run without drama.</text>
+  <text x="96" y="286" font-family="DejaVu Sans Mono, monospace" font-size="17" letter-spacing="1.6" fill="{t['slate']}">SANTA FE, AR · UTC-3 · REMOTE FOR US · EU · LATAM</text>
   <rect x="0" y="{h-4}" width="1280" height="4" fill="{t['accent']}"/>
 </svg>'''
 
@@ -39,10 +39,10 @@ def banner(t):
 def proof(t):
     w, h = 1280, 150
     cards = [
-        ("22 years", "IN PRODUCTION INFRASTRUCTURE"),
-        ("Venmo + Form3", "PAYMENTS PLATFORMS AT SCALE"),
+        ("22 years", "IN PRODUCTION INFRA"),
+        ("Venmo · Form3", "PAYMENTS PLATFORMS"),
         ("12s → 1s", "LEGACY APP LOAD TIME"),
-        ("~40%", "LESS DEPLOY TIME AND ERRORS"),
+        ("~40%", "LESS DEPLOY ERRORS"),
     ]
     cw, gap, x0 = 289, 20, 32
     y0, ch = 20, 108
@@ -51,8 +51,8 @@ def proof(t):
         x = x0 + i * (cw + gap)
         parts.append(f'<rect x="{x}" y="{y0}" width="{cw}" height="{ch}" rx="12" fill="{t["card"]}" stroke="{t["card_border"]}" stroke-width="1.5"/>')
         parts.append(f'<rect x="{x}" y="{y0+22}" width="3" height="64" rx="1.5" fill="{t["accent"]}"/>')
-        parts.append(f'<text x="{x+24}" y="{y0+58}" font-family="Inter Display, Inter, sans-serif" font-weight="700" font-size="30" letter-spacing="-0.5" fill="{t["ink"]}">{val}</text>')
-        parts.append(f'<text x="{x+24}" y="{y0+86}" font-family="DejaVu Sans Mono, monospace" font-size="11.5" letter-spacing="1.2" fill="{t["slate"]}">{lab}</text>')
+        parts.append(f'<text x="{x+24}" y="{y0+58}" font-family="Inter Display, Inter, sans-serif" font-weight="700" font-size="33" letter-spacing="-0.5" fill="{t["ink"]}">{val}</text>')
+        parts.append(f'<text x="{x+24}" y="{y0+86}" font-family="DejaVu Sans Mono, monospace" font-size="16.5" letter-spacing="0.8" fill="{t["slate"]}">{lab}</text>')
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">' + "".join(parts) + "</svg>"
 
 
