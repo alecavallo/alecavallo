@@ -1,4 +1,7 @@
-<img src="assets/banner.svg" alt="Alejandro Cavallo, site reliability, platform and cloud engineer, 22 years in production" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Alejandro Cavallo, site reliability, platform and cloud engineer, 22 years in production" width="100%">
+</picture>
 
 # Alejandro Cavallo
 
@@ -8,64 +11,72 @@
 
 **Now:** co-founder at [StoneIT Cloud](https://stoneitcloud.com), and building Linia, an AI customer-service agent for regulated verticals (fintech, healthcare, travel).
 
-[LinkedIn](https://www.linkedin.com/in/alejandrocavallo/) · [GitHub](https://github.com/alecavallo) · [StoneIT Cloud](https://stoneitcloud.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/alejandrocavallo/"><img src="https://img.shields.io/badge/LinkedIn-Alejandro%20Cavallo-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn: Alejandro Cavallo"></a>
+  <a href="https://github.com/alecavallo"><img src="https://img.shields.io/badge/GitHub-alecavallo-0A0E14?style=flat-square&logo=github&logoColor=white" alt="GitHub: alecavallo"></a>
+  <a href="https://stoneitcloud.com"><img src="https://img.shields.io/badge/StoneIT%20Cloud-stoneitcloud.com-0F766E?style=flat-square" alt="StoneIT Cloud"></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg">
+    <img src="assets/proof-light.svg" alt="22 years in production, Venmo and Form3 payments platforms, legacy app load time cut from 12 seconds to 1 second, roughly 40 percent less deploy time and errors" width="100%">
+  </picture>
+</p>
 
 ## What I do
 
-### Reliability engineering
+| Focus | In practice |
+| --- | --- |
+| **Reliability engineering** | Designing for failure: multi-region active-active setups, graceful shutdown for clustered services, WAF and DDoS protections, runbooks that hold up under pressure. At Venmo I kept QA and production clusters deployable and auditable. At Form3 I owned the Terraform Enterprise cluster the rest of the company provisioned with. |
+| **Cloud and platform architecture** | Mostly AWS: Lambda, SQS, S3, CloudWatch, CloudFront, EC2, plus DigitalOcean and Rackspace when the workload or the budget fits better. Migrated a production Rails app off Engine Yard, rebuilt a legacy PHP app in React and Node, cut its load time from about 12 seconds to 1 second, and led a client through PCI DSS certification using Vault. |
+| **Infrastructure as code and delivery** | Terraform, OpenTofu, Packer, Vault, Kubernetes, Helm, Docker and GitHub Actions. I build pipelines that lint, analyse and enforce conventions on every pull request, and I've written Go features into platform tooling when configuration alone wasn't enough. |
+| **Security and compliance** | Security is cheaper to design in than to bolt on. I've split databases so cardholder data stays inside PCI scope, evaluated egress filtering tools, written documents auditors could follow, and helped teams adopt secure coding practices without turning every merge into a negotiation. |
 
-Systems fail, and the design should assume it. I've built multi-region, active-active setups, graceful shutdown for clustered services, WAF and DDoS protections, and runbooks that hold up under pressure. At Venmo I kept QA and production clusters deployable and auditable. At Form3 I owned the Terraform Enterprise cluster the rest of the company used to provision infrastructure.
+## Where I've worked
 
-### Cloud and platform architecture
+| Years | Role | Company |
+| --- | --- | --- |
+| 2024 to now | Co-founder | [StoneIT Cloud](https://stoneitcloud.com), Argentina |
+| 2022 to 2024 | Senior Platform Engineer | Form3, London |
+| 2020 to 2022 | Site Reliability Engineer | Venmo, San Jose |
+| 2008 to 2020 | Independent developer and systems administrator | Freelance, US and Argentina |
+| 2004 to 2008 | Network operations, developer, support | UTN labs, Centro Privado de Computos, i2T |
 
-Cloud and platform engineering work is mostly AWS: Lambda, SQS, S3, CloudWatch, CloudFront, EC2, plus DigitalOcean and Rackspace when the workload or the budget fits better. I've migrated a production Rails app off Engine Yard, rebuilt a legacy PHP application in React and Node and cut its load time from about 12 seconds to 1 second, and led a client through PCI DSS certification using Vault to keep payment data locked down.
+## Selected work
 
-### Infrastructure as code and delivery
-
-Terraform, OpenTofu, Packer, Vault, Kubernetes, Helm, Docker and GitHub Actions. I build pipelines that lint, analyse and enforce conventions on every pull request, and I've written Go features into platform tooling when configuration alone wasn't enough. Deployment time and error rates dropped roughly 40% after one of those rebuilds.
-
-### Security and compliance
-
-Security is cheaper to design in than to bolt on. I've split databases so cardholder data stays inside PCI scope, evaluated egress filtering tools, written documents auditors could follow, and helped teams adopt secure coding practices without turning every merge into a negotiation.
-
-## Experience
-
-**Co-founder, StoneIT Cloud** · 2024 to now
-
-Cloud, DevOps and platform work for small companies and startups. I run delivery, mentor engineers and keep the technical bar high. Consulting and project engagements go through the company.
-
-**Senior Platform Engineer, Form3** · 2022 to 2024 · London
-
-Owned the Terraform Enterprise cluster, wrote the Go feature that lets nodes drain gracefully during scale-in and updates, built the CI pipeline for static analysis and secure coding checks, and hardened the cluster with WAF, DDoS protection and a CDN.
-
-**Site Reliability Engineer, Venmo** · 2020 to 2022 · San Jose
-
-Worked on resiliency and security across QA and production, helped engineers debug and deploy safely, reduced deployment complexity across environments, and produced the audit documentation external auditors asked for.
-
-**Independent developer and systems administrator** · 2008 to 2020
-
-Twelve years of freelance work for US and Argentine clients: PHP and CakePHP backends, release automation with Makefiles and rollback checkpoints, database splits for PCI DSS, performance work, and infrastructure across AWS, DigitalOcean, Rackspace and SoftLayer.
-
-**Earlier** · 2004 to 2008
-
-Started at UTN labs and network operations, then developer and support roles. Networking, IDS, firewalls and penetration testing from the start.
-
-## Open source and side builds
-
-- [`gemini-code-review-action`](https://github.com/Stone-IT-Cloud/gemini-code-review-action): AI code review GitHub Action that works with Gemini, OpenAI, Anthropic and DeepSeek models, splits large diffs and reads existing PR discussion before posting one review.
-- [`tofuops`](https://github.com/Stone-IT-Cloud/tofuops): single Go binary that provisions, verifies and runs an OpenTofu S3 state backend on AWS.
-- [`ai-security-analyzer`](https://github.com/alecavallo/ai-security-analyzer): generates security documentation for a project with an LLM pass.
-- Glucose device tooling: decoders and reporting helpers for Medtronic and Contour monitors, built with the open-source diabetes community.
+- **Form3:** Go feature for graceful node shutdown during cluster scale-in and updates, cutting cost without dropping user requests. CI pipeline for static analysis, conventions and security checks. WAF, DDoS protection, CDN and custom error pages for incident response.
+- **Venmo:** resiliency and security work across QA and production, cross-environment deployment simplification, and audit documentation external auditors accepted.
+- **StoneIT Cloud:** delivery for small companies, including one through PCI DSS certification and a legacy rebuild that cut deploy time and errors by roughly 40%.
+- **Open source:** [`gemini-code-review-action`](https://github.com/Stone-IT-Cloud/gemini-code-review-action) (AI review across Gemini, OpenAI, Anthropic and DeepSeek), [`tofuops`](https://github.com/Stone-IT-Cloud/tofuops) (OpenTofu S3 state backend in one Go binary), [`ai-security-analyzer`](https://github.com/alecavallo/ai-security-analyzer), and glucose monitor decoders built with the open-source diabetes community.
 
 ## Toolbox
 
-- **Cloud:** AWS (Lambda, SQS, S3, CloudWatch, CloudFront, EC2), DigitalOcean, Rackspace, SoftLayer
-- **IaC and delivery:** Terraform, OpenTofu, Packer, Vault, Kubernetes, Helm, Docker, GitHub Actions
-- **Languages:** Go, Python, TypeScript, JavaScript, PHP (CakePHP), Ruby, SQL, Bash
-- **Frontend when needed:** React, Node.js
-- **AI:** LLM integrations (Gemini, OpenAI, Anthropic, DeepSeek, OpenRouter), agent workflows
-- **Security and observability:** CloudWatch, WAF, DDoS protection, IDS, static analysis, PCI DSS
-- **Spoken languages:** Spanish (native), English (full professional)
+**Cloud and platform**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black)
+![Packer](https://img.shields.io/badge/Packer-02A8EF?style=flat-square&logo=packer&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vault](https://img.shields.io/badge/Vault-FFEC6E?style=flat-square&logo=vault&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+**Languages and frameworks**
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Also:** LLM integrations (Gemini, OpenAI, Anthropic, DeepSeek, OpenRouter), agent workflows, CloudWatch, WAF, IDS, static analysis. Spoken languages: Spanish (native), English (full professional).
 
 ## How I work
 
@@ -74,9 +85,9 @@ Started at UTN labs and network operations, then developer and support roles. Ne
 - Docs are part of the delivery. If the runbook is wrong, the system is wrong.
 - Security and observability belong in design review, not in the postmortem.
 
-## Education and certifications
+> "Alejandro displayed a deep understanding of the tasks at hand and effectively guided the project to completion, ensuring that we met all deadlines." — Martin Tamashiro, LinkedIn recommendation
 
-Systems engineering at Universidad Tecnológica Nacional (UTN). Certified in Terraform (HashiCorp), Kubernetes, Helm and Go.
+**Education and certifications:** Systems engineering, Universidad Tecnológica Nacional (UTN). Certified in Terraform (HashiCorp), Kubernetes, Helm and Go.
 
 ## Let's talk
 
