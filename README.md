@@ -4,7 +4,7 @@
 
 **Platform and site reliability engineer. I keep payment systems, and the teams behind them, out of trouble.**
 
-22 years in production infrastructure, including two payment companies and a cloud practice of my own. I work on the parts that wake people up: reliability, cloud architecture, Terraform and delivery pipelines. I still write code when the job calls for it, and documentation because future me has to operate what present me ships.
+22 years in production infrastructure, including two payments companies and a cloud practice of my own. I work on the parts that wake people up: reliability, cloud architecture, Terraform and delivery pipelines. I still write code when the job calls for it, and documentation because future me has to operate what present me ships.
 
 **Now:** co-founder at [StoneIT Cloud](https://stoneitcloud.com), and building Linia, an AI customer-service agent for regulated verticals (fintech, healthcare, travel).
 
@@ -18,7 +18,7 @@ Systems fail, and the design should assume it. I've built multi-region, active-a
 
 ### Cloud and platform architecture
 
-Mostly AWS: Lambda, SQS, S3, CloudWatch, CloudFront, EC2, plus DigitalOcean and Rackspace when the workload or the budget fits better. I've migrated a production Rails app off Engine Yard, rebuilt a legacy PHP application in React and Node and cut its load time from about 12 seconds to 1 second, and led a client through PCI DSS certification using Vault to keep payment data locked down.
+Cloud and platform engineering work is mostly AWS: Lambda, SQS, S3, CloudWatch, CloudFront, EC2, plus DigitalOcean and Rackspace when the workload or the budget fits better. I've migrated a production Rails app off Engine Yard, rebuilt a legacy PHP application in React and Node and cut its load time from about 12 seconds to 1 second, and led a client through PCI DSS certification using Vault to keep payment data locked down.
 
 ### Infrastructure as code and delivery
 
