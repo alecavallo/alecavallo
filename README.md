@@ -24,22 +24,29 @@
 
 ## What I do
 
-| Focus | In practice |
-| --- | --- |
-| **Reliability engineering** | Designing for failure: multi-region active-active setups, graceful shutdown for clustered services, WAF and DDoS protections, runbooks that hold up under pressure. At Venmo I kept QA and production clusters deployable and auditable. At Form3 I owned the Terraform Enterprise cluster the rest of the company provisioned with. |
-| **Cloud and platform architecture** | Mostly AWS: Lambda, SQS, S3, CloudWatch, CloudFront, EC2, plus DigitalOcean and Rackspace when the workload or the budget fits better. Migrated a production Rails app off Engine Yard, rebuilt a legacy PHP app in React and Node, cut its load time from about 12 seconds to 1 second, and led a client through PCI DSS certification using Vault. |
-| **Infrastructure as code and delivery** | Terraform, OpenTofu, Packer, Vault, Kubernetes, Helm, Docker and GitHub Actions. I build pipelines that lint, analyse and enforce conventions on every pull request, and I've written Go features into platform tooling when configuration alone wasn't enough. |
-| **Security and compliance** | Security is cheaper to design in than to bolt on. I've split databases so cardholder data stays inside PCI scope, evaluated egress filtering tools, written documents auditors could follow, and helped teams adopt secure coding practices without turning every merge into a negotiation. |
+### Reliability engineering
+
+Systems fail, and the design should assume it. I've built multi-region active-active setups, graceful shutdown for clustered services, WAF and DDoS protections, and runbooks that hold up under pressure. At Venmo I kept QA and production clusters deployable and auditable. At Form3 I owned the Terraform Enterprise cluster the rest of the company provisioned with.
+
+### Cloud and platform architecture
+
+Mostly AWS: Lambda, SQS, S3, CloudWatch, CloudFront, EC2, plus DigitalOcean and Rackspace when the workload or the budget fits better. I migrated a production Rails app off Engine Yard, rebuilt a legacy PHP app in React and Node (12 seconds to 1 second), and led a client through PCI DSS certification using Vault.
+
+### Infrastructure as code and delivery
+
+Terraform, OpenTofu, Packer, Vault, Kubernetes, Helm, Docker and GitHub Actions. My pipelines lint, analyse and enforce conventions on every pull request. I've also written Go features into platform tooling when configuration alone wasn't enough.
+
+### Security and compliance
+
+Security is cheaper to design in than to bolt on. I've split databases so cardholder data stays inside PCI scope, evaluated egress filtering tools, written documentation auditors could follow, and helped teams adopt secure coding practices.
 
 ## Where I've worked
 
-| Years | Role | Company |
-| --- | --- | --- |
-| 2024 to now | Co-founder | [StoneIT Cloud](https://stoneitcloud.com), Argentina |
-| 2022 to 2024 | Senior Platform Engineer | Form3, London |
-| 2020 to 2022 | Site Reliability Engineer | Venmo, San Jose |
-| 2008 to 2020 | Independent developer and systems administrator | Freelance, US and Argentina |
-| 2004 to 2008 | Network operations, developer, support | UTN labs, Centro Privado de Computos, i2T |
+- **2024 to now:** Co-founder at [StoneIT Cloud](https://stoneitcloud.com), Argentina. Cloud, DevOps and platform delivery, mentoring, and keeping the technical bar high.
+- **2022 to 2024:** Senior Platform Engineer at Form3, London.
+- **2020 to 2022:** Site Reliability Engineer at Venmo, San Jose.
+- **2008 to 2020:** Independent developer and systems administrator for US and Argentine clients.
+- **2004 to 2008:** Network operations, developer and support roles at UTN labs, Centro Privado de Computos and i2T.
 
 ## Selected work
 
