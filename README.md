@@ -3,8 +3,6 @@
   <img src="assets/banner-light.svg" alt="Alejandro Cavallo, site reliability, platform and cloud engineer, 22 years in production" width="100%">
 </picture>
 
-# Alejandro Cavallo
-
 **Platform and site reliability engineer. I keep payment systems, and the teams behind them, out of trouble.**
 
 22 years in production infrastructure, including two payments companies and a cloud practice of my own. I work on the parts that wake people up: reliability, cloud architecture, Terraform and delivery pipelines. I still write code when the job calls for it, and documentation because future me has to operate what present me ships.
